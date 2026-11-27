@@ -1,5 +1,6 @@
 import pandas as pd
 import os
+print("Santiago Medrano NC 0103")
 
 # URL del conjunto de datos
 url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/titanic.csv"
@@ -30,3 +31,4 @@ print("\\nCANTIDAD DE SUPERVIVIENTES")
 print(y.value_counts())
 print("\\nVALORES FALTANTES")
 print(datos.isnull().sum())
+print("Santiago Medrano NC 0103")

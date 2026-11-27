@@ -1,5 +1,6 @@
 import pandas as pd
 import os
+print("Santiago Medrano NC 0103")
 
 # URL del dataset
 url = "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv"
@@ -44,3 +45,4 @@ print(y.head())
 
 print("\\nCALIFICACIONES REGISTRADAS")
 print(y.value_counts().sort_index())
+print("Santiago Medrano NC 0103")

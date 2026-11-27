@@ -1,5 +1,6 @@
 import pandas as pd
 import os
+print("Santiago Medrano NC 0103")
 
 # URL del dataset
 url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/tips.csv"
@@ -43,3 +44,4 @@ print(y.head())
 
 print("\\nPROMEDIO DE PROPINA")
 print(y.mean())
+print("Santiago Medrano NC 0103")

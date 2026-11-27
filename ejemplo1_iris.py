@@ -1,6 +1,7 @@
 import pandas as pd
 import os
 # Santiago Medrano NC 0103
+print("Santiago Medrano NC 0103")
 # URL del dataset público para leer datos de Iris.csv
 url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv"
 # Descargar y cargar el CSV
@@ -28,3 +29,4 @@ y = datos["species"]
 print(y.head())
 print("\\nESPECIES REGISTRADAS con la opcion unica ")
 print(y.unique())
+print("Santiago Medrano NC 0103")
